@@ -1,0 +1,41 @@
+{
+    "name": "ilyasmakari/composer-lifecycle-scripts",
+    "autoload": {
+        "psr-4": {
+            "Ilyasmakari\\ComposerLifecycleScripts\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ilyas Makari",
+            "email": "21266386+IlyasMakari@users.noreply.github.com"
+        }
+    ],
+    "require": {},
+    "scripts": {
+        "pre-install-cmd": [
+            "echo Pre-install-cmd triggered"
+        ],
+        "post-install-cmd": [
+            "echo Post-install-cmd triggered"
+        ],
+        "pre-package-install": [
+            "echo Pre-package-install triggered"
+        ],
+        "post-package-install": [
+            "echo Post-package-install triggered"
+        ],
+        "pre-package-update": [
+            "echo Pre-package-update triggered"
+        ],
+        "post-package-update": [
+            "echo Post-package-update triggered"
+        ],
+        "pre-package-uninstall": [
+            "echo Pre-package-uninstall triggered"
+        ],
+        "post-package-uninstall": [
+            "echo Post-package-uninstall triggered"
+        ]
+    }
+}
